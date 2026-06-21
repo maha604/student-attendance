@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance System</title>
+</head>
+<body>
+
+    <h1 align="center">STUDENT ATTENDANCE SYSTEM</h1>
+
+    <h2>Admin Login</h2>
+
+    <input type="email" id="adminEmail" placeholder="Admin Email">
+    <br><br>
+
+    <input type="password" id="adminPassword" placeholder="Password">
+    <br><br>
+
+    <button onclick="adminLogin()">Login</button>
+
+    <hr>
+
+    <h2>Student Login</h2>
+
+    <input type="email" id="studentEmail" placeholder="Student Email">
+    <br><br>
+
+    <input type="password" id="studentPassword" placeholder="Password">
+    <br><br>
+
+    <button onclick="studentLogin()">Login</button>
+
+    <script>
+        function adminLogin() {
+            let email = document.getElementById("adminEmail").value;
+            let password = document.getElementById("adminPassword").value;
+
+            if (email === "admin123@gmail.com" &&
+                password === "admin@123") {
+
+                window.location.href = "admin.html";
+
+            } else {
+                alert("Wrong Admin Email or Password!");
+            }
+        }
+
+        function studentLogin() {
+            let email = document.getElementById("studentEmail").value;
+            let password = document.getElementById("studentPassword").value;
+
+            if (email === "prem08@gmail.com" &&
+                password === "prem@08") {
+
+                window.location.href = "student.html";
+
+            } else {
+                alert("Wrong Student Email or Password!");
+            }
+        }
+    </script>
+
+</body>
+</html>
